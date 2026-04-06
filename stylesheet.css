@@ -1,0 +1,121 @@
+/* 1. すべての要素の余白をリセット（白い隙間対策） */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Avenir Next";
+}
+
+/* 2. ヘッダーの設定 */
+.header {
+  background-color: #155AA8;
+  color: #fff;
+  height: 120px;
+  padding: 0 40px; /* 左右に余白を作る */
+  
+  /* Flexboxで横並びにする */
+  display: flex;
+  justify-content: space-between; /* これでロゴが左、リストが右に分かれます */
+  align-items: center;           /* これで上下中央の高さがピッタリ揃います */
+}
+
+.header-logo {
+  /* float: left; は削除 */
+  font-size: 24px; /* 見やすいサイズに調整 */
+}
+
+.header-list ul {
+  display: flex; /* リストの中身も横並びにする */
+  list-style: none;
+}
+
+.header-list li {
+  /* float: left; は削除 */
+  margin-left: 20px; /* メニュー同士の隙間を作る */
+  padding: 0;        /* 余計なパディングをリセット */
+}
+
+/* 3. メインエリアの設定（水色の部分） */
+.main {
+  background-color: #cdcdcc;
+  height: auto;        /* 中身に合わせて伸びる */
+  padding: 40px;      /* 上下に余裕を持たせる */
+  min-height: 500px;  /* 中身が少なくても最低限の高さ */
+}
+
+.section-title {
+  border-bottom: 2px solid #dee7ec;
+  font-size: 28px;
+  padding-bottom: 15px;
+  margin-bottom: 50px;
+}
+
+a {
+    color: #ffffff;
+}
+
+
+/* 4. 画像と文字の並び（Flexboxで中央寄せ） */
+.contents {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  height: auto;
+}
+
+.contents-item {
+  text-align: center;
+}
+
+.contents-item img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  margin-top: 15px;
+}
+
+.contents-item p {
+  font-size: 17px;
+  margin-top: 15px;
+}
+
+/* 5. フッターの設定（隙間を完全に消す） */
+.footer {
+  background-color: #155AA8;
+  color: #fff;
+  height: 100px;
+  padding: 20px 40px;
+  clear: both; /* 上の要素のfloatの影響を完全にリセット */
+}
+
+.footer-logo {
+  float: left;
+  font-size: 15px;
+}
+
+.footer-list {
+  float: right;
+}
+
+.footer-list li {
+  padding-bottom: 10px;
+  list-style: none;
+}
+
+.contact-submit{
+  background-color:#ffffff;
+  color:#ffffff;
+}
+
+input {
+  width: 30px;
+  height: 30px;
+  margin-top:10px;
+  margin-bottom:1px;
+  font-size:20px;
+  border:1px solid #dee7ec;
+}
